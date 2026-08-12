@@ -1,0 +1,100 @@
+body {
+    line-height: 1.6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #C8A03A;
+    color: hsl(0, 11%, 5%);
+    margin: 0;
+    padding: 70px;
+}
+.container {
+    border-radius: 5px;
+    margin: auto;
+    background-color: hsl(0, 0%, 0%);
+    max-width: 800px;
+    color: #C8A03A ;
+justify-content: center;
+text-align: center;
+line-height: 50px;
+}
+.somaimg {
+    height: 150px;
+    width: 170px;
+}
+.vik {
+    height: 150px;
+    width: 170px;
+}
+.yog {
+    height: 160px;
+    width: 170px;
+}
+.usman {
+    height: 160px;
+    width: 170px;
+}
+.navbar {
+    display: block;
+    background-color: #F5E6C8;
+    margin: 0;
+    padding:20px;
+    list-style: none;
+    
+    border-radius: 20px;
+    
+}
+.navbar li a {
+    color: hsl(0, 100%, 3%);
+transition: 0.3s ease;
+padding: 20px;
+text-decoration: none;
+}
+.navbar li.left {
+    float: left;
+}
+.navbar li a:hover {
+background-color: aquamarine;
+display: blocl;
+}
+.arun {
+    height: 160px;
+    width: 170px;
+}
+.container2 {
+    border-radius: 5px;
+    margin: auto;
+    background-color: hsl(0, 0%, 0%);
+    max-width: 800px;
+    color: #C8A03A ;
+justify-content: center;
+text-align: center;
+line-height: 50px;
+border-color: blue 3px;
+}
+.bhag {
+    height: 160px;
+    width: 170px;
+}
+.sukh {
+    height: 160px;
+    width: 170px;
+}
+.shiv {
+    height: 160px;
+    width: 170px;
+}
+.gan {
+    height: 160px;
+    width: 170px;
+}
+.nehru {
+    height: 200px;
+    width: 200px;
+}
+.ambed {
+    height: 200px;
+    width: 200px;
+}
+.bose {
+    height: 200px;
+    width: 200px;
+}
